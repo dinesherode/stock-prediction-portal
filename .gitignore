@@ -131,7 +131,7 @@ celerybeat.pid
 # SageMath parsed files
 *.sage.py
 
-# Environments
+# git add .ironments
 .env
 .venv
 env/
